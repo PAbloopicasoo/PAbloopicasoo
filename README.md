@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @PAbloopicasoo
 - 👀 I’m interested coding
-- 🌱 I’m currently learning web dev
+-
 - 💞️ I’m looking to collaborate on projects
 - 📫 How to reach me aanjaneyade41@gmail.com
 - 😄 
